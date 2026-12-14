@@ -1,0 +1,14 @@
+{
+  "name": "davidryan59-mods",
+  "description": "Small add-ons for Claude Code by David Ryan",
+  "owner": {
+    "name": "David Ryan"
+  },
+  "plugins": [
+    {
+      "name": "context-meter",
+      "source": "./context-meter",
+      "description": "Shows context used, the context limit and minutes to prompt-cache expiry above the prompt"
+    }
+  ]
+}

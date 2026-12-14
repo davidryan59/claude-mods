@@ -1,0 +1,11 @@
+{
+  "name": "context-meter",
+  "version": "1.0.0",
+  "description": "Shows context used, the context limit and minutes to prompt-cache expiry above the prompt",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "David Ryan"
+  },
+  "homepage": "https://github.com/davidryan59/claude-mods",
+  "license": "MIT"
+}
